@@ -1,2 +1,3 @@
 # sinhala-lms-sample
-Sample LMS (demo only, no real data)
+
+Sample LMS. Demo only: no real payments, students or data.
